@@ -83,7 +83,7 @@
 ### 📈 Some Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Hamidmidoun&show_icons=true&locale=en&layout=compact" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=midounhamid&show_icons=true&locale=en&layout=compact" alt="Top Languages" />
   <br><br>
-  <img src="https://github-readme-stats.vercel.app/api?username=Hamidmidoun&show_icons=true&locale=en" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=midounhamid&show_icons=true&locale=en" alt="GitHub Stats" />
 </p>
